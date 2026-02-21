@@ -1,0 +1,16 @@
+body {
+  text-align: center;
+  margin-top: 100px;
+}
+
+.question-container {
+  position: relative;
+  width: 300px;
+  height: 200px;
+  margin: auto;
+  border: 1px solid #ccc;
+}
+
+#noBtn {
+  position: absolute;
+}
